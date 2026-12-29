@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>OPD Manager | Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="index.html">OPD <span>Manager</span>
+    </a>
+    <div class="topnote">Offline clinic workspace</div>
+  </header>
+<div class="layout">
+  <aside class="sidebar">
+    <nav>
+      <a class="active" href="index.html">Dashboard</a>
+      <a href="patients.html">Patients</a>
+      <a href="new-visit.html">New visit</a>
+      <a href="reports.html">Reports</a>
+      <a href="settings.html">Backup & settings</a>
+    </nav>
+    <p class="sidefoot">Single-device offline storage</p>
+  </aside>
+<main class="content">
+  <div class="pagehead">
+    <div>
+      <p class="eyebrow">OVERVIEW</p>
+      <h1>Dashboard</h1>
+      <p class="muted">A quick view of today's OPD activity.</p>
+    </div>
+    <a class="btn primary" href="new-visit.html">＋ Add new visit</a>
+  </div>
+<section class="stats">
+  <article class="stat">
+    <span>Patients today</span>
+    <strong id="todayCount">0</strong>
+    <small>Today's visits</small>
+  </article>
+  <article class="stat">
+    <span>Collected today</span><strong id="todayCash">₹0</strong>
+    <small>Paid visits</small>
+  </article>
+  <article class="stat">
+    <span>Pending today</span>
+    <strong id="todayPending">₹0</strong>
+    <small>Unpaid amount</small>
+  </article>
+  <article class="stat">
+    <span>Registered patients</span>
+    <strong id="patientCount">0</strong>
+    <small>Total patient profiles</small></article></section>
+<section class="card">
+  <div class="sectionhead">
+    <div>
+      <h2>Today's visits</h2>
+      <p class="muted">Patient queue and payment status</p>
+    </div>
+    <a href="reports.html" class="textlink">View reports →</a>
+  </div>
+  <div class="tablewrap">
+    <table>
+      <thead>
+        <tr>
+          <th>Token</th>
+          <th>Patient</th>
+          <th>Age / Sex</th>
+          <th>Fee</th>
+          <th>Payment</th>
+        </tr></thead>
+      <tbody id="todayRows">
+      </tbody>
+    </table>
+  </div>
+  <p id="todayEmpty" class="empty">No visits recorded today.</p>
+</section>
+<div class="notice">Important: This starter stores records in this browser on this device. Export backups regularly. It is not a certified electronic medical record system.</div>
+</main>
+</div>
+  <script src="app.js"></script>
+</body>
+  </html>
