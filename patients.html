@@ -1,0 +1,62 @@
+<!doctype html>
+  <html lang="en">
+  <head><meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+    <title>Patients | OPD Manager</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="index.html">OPD <span>Manager</span>
+      </a>
+      <div class="topnote">Offline clinic workspace
+      </div>
+    </header>
+    <div class="layout">
+      <aside class="sidebar">
+        <nav>
+          <a href="index.html">Dashboard</a>
+          <a class="active" href="patients.html">Patients</a>
+          <a href="new-visit.html">New visit</a>
+          <a href="reports.html">Reports</a>
+          <a href="settings.html">Settings</a>
+        </nav>
+        <p class="sidefoot">Single-device offline storage</p>
+      </aside>
+      <main class="content">
+        <div class="pagehead">
+          <div>
+            <h1>Patients</h1>
+            <p class="muted">Search registered patients and review their visit history.</p>
+          </div>
+          <a class="btn primary" href="new-visit.html">＋ Register patient</a>
+        </div>
+        <section class="card">
+          <div class="sectionhead">
+            <h2>Patient register</h2>
+            <input id="patientSearch" class="search" placeholder="Search name or mobile…" oninput="renderPatients()">
+          </div>
+          <div class="tablewrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Name</th>
+                  <th>Mobile</th>
+                  <th>Age / Sex</th>
+                  <th>Visits</th>
+                  <th>Action</th>
+                </tr>
+              </thead>
+              <tbody id="patientRows">
+              </tbody>
+            </table>
+          </div>
+          <p id="patientEmpty" class="empty">No matching patients.</p>
+        </section>
+        <section class="card hidden" id="patientDetail">
+        </section>
+      </main>
+    </div>
+    <script src="app.js"></script>
+  </body>
+  </html>
