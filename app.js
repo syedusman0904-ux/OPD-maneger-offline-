@@ -10,7 +10,7 @@ function showGate() {
   if (sessionStorage.getItem(HUMAN_KEY)) return document.documentElement.classList.add('verified');
   const gate = document.createElement('div');
   gate.className = 'gate';
-  gate.innerHTML = '<div><h2>Welcome to OPD Manager</h2><p class="muted">Confirm you are a person to open the register.</p><button class="btn primary">I am human</button></div>';
+  gate.innerHTML = '<div><h2>Welcome to OPD Manager</h2><p class="muted">Confirm you are a person to open the register.</p><button class="btn primary">I am not not robot</button></div>';
   document.body.appendChild(gate);
   const button = gate.querySelector('button');
   button.focus();
